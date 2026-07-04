@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <PackageId>Arora.AroraQL</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>AroraQL Contributors</Authors>
+    <Description>A lightweight JSON query language for .NET. Clients send a single JSON payload (from, select, where, orderBy, skip/take) to one dynamic generic endpoint, and AroraQL executes it against any IEnumerable&lt;T&gt; via LINQ expression trees — with nested paths, projection, and ASP.NET Core minimal API integration.</Description>
+    <PackageTags>json;query;linq;expressions;minimal-api;aspnetcore;querybuilder</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryType>git</RepositoryType>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>
